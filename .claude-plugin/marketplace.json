@@ -1,0 +1,15 @@
+{
+  "name": "pluggzy-whatsapp-agent",
+  "owner": {
+    "name": "Pluggzy",
+    "url": "https://pluggzy.com"
+  },
+  "plugins": [
+    {
+      "name": "pluggzy-whatsapp-agent",
+      "source": "./",
+      "description": "WhatsApp from your AI. Nothing goes out without your yes.",
+      "category": "productivity"
+    }
+  ]
+}

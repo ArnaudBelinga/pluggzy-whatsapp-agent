@@ -1,0 +1,21 @@
+{
+  "name": "pluggzy-whatsapp-agent",
+  "version": "1.0.0",
+  "description": "11 skills that work on your chats from your AI: reply writer, voice matcher, follow-up, group digest, voice notes, who's waiting, reply planner, promise tracker, plus a humanizer, five checks and your final say.",
+  "author": {
+    "name": "Pluggzy",
+    "url": "https://pluggzy.com"
+  },
+  "homepage": "https://pluggzy.com",
+  "repository": "https://github.com/ArnaudBelinga/pluggzy-whatsapp-agent",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "mcp",
+    "claude",
+    "chatgpt",
+    "skills",
+    "humanizer",
+    "pluggzy"
+  ]
+}

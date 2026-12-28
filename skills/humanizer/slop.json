@@ -1,0 +1,600 @@
+{
+ "version": "2.0",
+ "note": "Lexicon for humanize.py and detect.py, English and French. 'replace' is swapped automatically because the sentence stays correct. 'drop' is deleted only at the start of a sentence. 'flag' is reported, never changed, because the right fix depends on the sentence. Edit it: delete words you really use.",
+ "invisible": [
+  {
+   "cp": "U+200B",
+   "name": "ZERO WIDTH SPACE",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200C",
+   "name": "ZERO WIDTH NON-JOINER",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200D",
+   "name": "ZERO WIDTH JOINER",
+   "action": "delete"
+  },
+  {
+   "cp": "U+2060",
+   "name": "WORD JOINER",
+   "action": "delete"
+  },
+  {
+   "cp": "U+FEFF",
+   "name": "ZERO WIDTH NO-BREAK SPACE / BOM",
+   "action": "delete"
+  },
+  {
+   "cp": "U+00AD",
+   "name": "SOFT HYPHEN",
+   "action": "delete"
+  },
+  {
+   "cp": "U+180E",
+   "name": "MONGOLIAN VOWEL SEPARATOR",
+   "action": "delete"
+  },
+  {
+   "cp": "U+061C",
+   "name": "ARABIC LETTER MARK",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200E",
+   "name": "LEFT-TO-RIGHT MARK",
+   "action": "delete"
+  },
+  {
+   "cp": "U+200F",
+   "name": "RIGHT-TO-LEFT MARK",
+   "action": "delete"
+  },
+  {
+   "cp": "U+E0000-U+E007F",
+   "name": "TAG CHARACTERS (invisible ASCII smuggling)",
+   "action": "delete"
+  },
+  {
+   "cp": "U+00A0",
+   "name": "NO-BREAK SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+202F",
+   "name": "NARROW NO-BREAK SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2009",
+   "name": "THIN SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2007",
+   "name": "FIGURE SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2003",
+   "name": "EM SPACE",
+   "action": "space"
+  },
+  {
+   "cp": "U+2002",
+   "name": "EN SPACE",
+   "action": "space"
+  }
+ ],
+ "typographic": [
+  {
+   "from": "—",
+   "to": ", ",
+   "name": "EM DASH"
+  },
+  {
+   "from": "–",
+   "to": "-",
+   "name": "EN DASH"
+  },
+  {
+   "from": "‘",
+   "to": "'",
+   "name": "CURLY SINGLE QUOTE"
+  },
+  {
+   "from": "’",
+   "to": "'",
+   "name": "CURLY APOSTROPHE"
+  },
+  {
+   "from": "“",
+   "to": "\"",
+   "name": "CURLY DOUBLE QUOTE"
+  },
+  {
+   "from": "”",
+   "to": "\"",
+   "name": "CURLY DOUBLE QUOTE"
+  },
+  {
+   "from": "…",
+   "to": "...",
+   "name": "ELLIPSIS"
+  }
+ ],
+ "shared_structures": [
+  {
+   "id": "hype-emoji",
+   "name": "Rocket / fire / bulb / sparkle / dart emoji",
+   "regex": "[🚀🔥💡✨🎯]",
+   "weight": 1,
+   "fix": "Delete it, or use one your reader would not predict."
+  },
+  {
+   "id": "hashtag-wall",
+   "name": "Hashtag wall (4+)",
+   "regex": "(?:#\\w+\\s*){4,}",
+   "weight": 1,
+   "fix": "Keep three at most, only ones people really follow."
+  }
+ ],
+ "en": {
+  "replace": [
+   {
+    "find": "delve into",
+    "replace": "look into"
+   },
+   {
+    "find": "delves into",
+    "replace": "looks into"
+   },
+   {
+    "find": "delving into",
+    "replace": "looking into"
+   },
+   {
+    "find": "utilize",
+    "replace": "use"
+   },
+   {
+    "find": "utilizes",
+    "replace": "uses"
+   },
+   {
+    "find": "utilized",
+    "replace": "used"
+   },
+   {
+    "find": "utilizing",
+    "replace": "using"
+   },
+   {
+    "find": "leveraging",
+    "replace": "using"
+   },
+   {
+    "find": "commence",
+    "replace": "start"
+   },
+   {
+    "find": "embark on",
+    "replace": "start"
+   },
+   {
+    "find": "embarked on",
+    "replace": "started"
+   },
+   {
+    "find": "in order to",
+    "replace": "to"
+   },
+   {
+    "find": "a plethora of",
+    "replace": "plenty of"
+   },
+   {
+    "find": "a myriad of",
+    "replace": "many"
+   },
+   {
+    "find": "a wide range of",
+    "replace": "many"
+   },
+   {
+    "find": "a testament to",
+    "replace": "proof of"
+   },
+   {
+    "find": "seamlessly",
+    "replace": "smoothly"
+   },
+   {
+    "find": "seamless",
+    "replace": "smooth"
+   },
+   {
+    "find": "cutting-edge",
+    "replace": "new"
+   },
+   {
+    "find": "innovative",
+    "replace": "new"
+   },
+   {
+    "find": "groundbreaking",
+    "replace": "new"
+   },
+   {
+    "find": "unparalleled",
+    "replace": "rare"
+   },
+   {
+    "find": "invaluable",
+    "replace": "very useful"
+   },
+   {
+    "find": "meticulously",
+    "replace": "carefully"
+   },
+   {
+    "find": "meticulous",
+    "replace": "careful"
+   },
+   {
+    "find": "robust",
+    "replace": "solid"
+   },
+   {
+    "find": "pivotal",
+    "replace": "key"
+   },
+   {
+    "find": "crucial",
+    "replace": "important"
+   },
+   {
+    "find": "nevertheless",
+    "replace": "still"
+   },
+   {
+    "find": "furthermore",
+    "replace": "also"
+   },
+   {
+    "find": "moreover",
+    "replace": "also"
+   },
+   {
+    "find": "additionally",
+    "replace": "also"
+   }
+  ],
+  "drop": [
+   "it is worth noting that",
+   "it's worth noting that",
+   "it is important to note that",
+   "it's important to note that",
+   "it's no secret that",
+   "needless to say",
+   "in today's fast-paced world",
+   "in today's digital age",
+   "in today's digital landscape",
+   "in the ever-evolving landscape of business",
+   "let that sink in",
+   "read that again",
+   "let's face it",
+   "notably",
+   "importantly"
+  ],
+  "flag": [
+   "delve",
+   "leverage",
+   "leveraged",
+   "harness",
+   "foster",
+   "elevate",
+   "unlock",
+   "unleash",
+   "supercharge",
+   "empower",
+   "empowers",
+   "facilitate",
+   "streamline",
+   "spearhead",
+   "underscore",
+   "underscores",
+   "showcase",
+   "amplify",
+   "revolutionize",
+   "cultivate",
+   "curated",
+   "deep dive",
+   "landscape",
+   "journey",
+   "ecosystem",
+   "realm",
+   "tapestry",
+   "beacon",
+   "cornerstone",
+   "paradigm",
+   "synergy",
+   "arsenal",
+   "treasure trove",
+   "north star",
+   "holistic",
+   "bespoke",
+   "transformative",
+   "multifaceted",
+   "comprehensive",
+   "profound",
+   "compelling",
+   "remarkable",
+   "vital",
+   "myriad",
+   "game-changer",
+   "game changer",
+   "game-changing",
+   "next level",
+   "move the needle",
+   "when it comes to",
+   "at the end of the day",
+   "here's the thing",
+   "picture this",
+   "imagine a world where",
+   "food for thought",
+   "buckle up",
+   "spoiler alert",
+   "without further ado",
+   "the harsh truth",
+   "the future is here",
+   "we've all been there",
+   "save this for later",
+   "ultimately",
+   "thus",
+   "hence",
+   "consequently",
+   "thrilled to",
+   "humbled to",
+   "excited to announce",
+   "i'm excited to share",
+   "had the opportunity to",
+   "in conclusion",
+   "in essence"
+  ],
+  "structures": [
+   {
+    "id": "not-just",
+    "name": "\"It's not just X, it's Y\"",
+    "regex": "(?i)\\b(?:it|this|that)(?:'s| is)(?: not|n't) (?:just|only|merely) [^.!?\\n]{2,60}[,.;] ?(?:it|this|that)(?:'s| is)\\b",
+    "weight": 1,
+    "fix": "Say Y. Drop the setup."
+   },
+   {
+    "id": "isnt-about",
+    "name": "\"It isn't about X. It's about Y.\"",
+    "regex": "(?i)\\b(?:this|it)(?:'s not| is not| isn't) about [^.!?\\n]{2,60}[,.!;] ?it'?s about\\b",
+    "weight": 1,
+    "fix": "Say what it is about, once."
+   },
+   {
+    "id": "not-only",
+    "name": "\"Not only X but also Y\"",
+    "regex": "(?i)\\bnot only\\b[^.!?\\n]{2,80}\\bbut also\\b",
+    "weight": 1,
+    "fix": "Two plain sentences, or just the stronger half."
+   },
+   {
+    "id": "no-no-just",
+    "name": "\"No X. No Y. Just Z.\"",
+    "regex": "(?i)\\bno [^.!?\\n]{1,30}[.,] no [^.!?\\n]{1,30}[.,] (?:just|only)\\b",
+    "weight": 1,
+    "fix": "Name what it is. The denials are padding."
+   },
+   {
+    "id": "staged-question",
+    "name": "Staged one-line question",
+    "regex": "(?im)^\\s*(?:the (?:result|best part|kicker|catch|problem|lesson|takeaway)|why|how|so what)\\?\\s*$",
+    "weight": 1,
+    "fix": "Give the answer without asking the question."
+   },
+   {
+    "id": "what-i-learned",
+    "name": "\"Here's what I learned\"",
+    "regex": "(?i)\\bhere's (?:what|how|why) (?:i|we|it|this|that)\\b[^.!?\\n]{0,30}[:.]",
+    "weight": 1,
+    "fix": "Skip the announcement and say it."
+   },
+   {
+    "id": "bait",
+    "name": "Reflex engagement bait",
+    "regex": "(?im)(?:\\bagree\\?|\\bthoughts\\?|\\bwho else\\b[^\\n]*\\?|\\bam i wrong\\?|\\bwhat (?:are your thoughts|do you think)\\?)\\s*$",
+    "weight": 1,
+    "fix": "Ask something only this post could ask, or stop on the last fact."
+   },
+   {
+    "id": "triad",
+    "name": "Rule of three",
+    "regex": "(?i)\\b[\\w-]+, [\\w-]+,? and [\\w-]+[.!]",
+    "weight": 0.5,
+    "fix": "Fine if it is a real list. If it is rhythm, keep the best one."
+   },
+   {
+    "id": "ai-self",
+    "name": "Model self-reference",
+    "regex": "(?i)\\bas an ai\\b|\\bas a (?:large )?language model\\b",
+    "weight": 2,
+    "fix": "Remove it."
+   }
+  ]
+ },
+ "fr": {
+  "replace": [
+   {
+    "find": "afin de",
+    "replace": "pour"
+   },
+   {
+    "find": "dans le but de",
+    "replace": "pour"
+   },
+   {
+    "find": "à l'heure actuelle",
+    "replace": "aujourd'hui"
+   },
+   {
+    "find": "au sein du",
+    "replace": "dans le"
+   },
+   {
+    "find": "au sein des",
+    "replace": "dans les"
+   },
+   {
+    "find": "au sein de",
+    "replace": "dans"
+   },
+   {
+    "find": "tirer parti du",
+    "replace": "utiliser le"
+   },
+   {
+    "find": "tirer parti des",
+    "replace": "utiliser les"
+   },
+   {
+    "find": "tirer parti de",
+    "replace": "utiliser"
+   }
+  ],
+  "drop": [
+   "il est important de noter que",
+   "il est important de souligner que",
+   "il convient de noter que",
+   "il est à noter que",
+   "force est de constater que",
+   "il va sans dire que",
+   "dans un monde en constante évolution",
+   "à l'ère du numérique"
+  ],
+  "flag": [
+   "crucial",
+   "cruciale",
+   "cruciaux",
+   "crucialement",
+   "incontournable",
+   "incontournables",
+   "primordial",
+   "primordiale",
+   "indéniable",
+   "indéniablement",
+   "véritable",
+   "véritables",
+   "robuste",
+   "robustes",
+   "holistique",
+   "synergie",
+   "synergies",
+   "écosystème",
+   "paysage",
+   "levier",
+   "leviers",
+   "plonger dans",
+   "plongez dans",
+   "plongeons dans",
+   "au cœur de",
+   "booster",
+   "boostez",
+   "révolutionner",
+   "révolutionne",
+   "révolutionnaire",
+   "libérer le potentiel",
+   "libérez le potentiel",
+   "exploiter pleinement",
+   "optimiser",
+   "optimisez",
+   "sublimer",
+   "naviguer dans",
+   "façonner",
+   "changer la donne",
+   "change la donne",
+   "passer au niveau supérieur",
+   "faire passer au niveau supérieur",
+   "clé en main",
+   "sans couture",
+   "dans un monde où",
+   "que vous soyez",
+   "en constante évolution",
+   "sans plus attendre",
+   "en conclusion",
+   "en somme",
+   "en définitive",
+   "par ailleurs",
+   "en outre",
+   "de surcroît",
+   "néanmoins",
+   "ainsi donc",
+   "c'est là que",
+   "n'hésitez pas à",
+   "n'hésite pas à",
+   "laissez-moi vous dire",
+   "ravi de vous annoncer",
+   "ravie de vous annoncer",
+   "fier de vous annoncer",
+   "fière de vous annoncer"
+  ],
+  "structures": [
+   {
+    "id": "pas-juste",
+    "name": "« Ce n'est pas X, c'est Y »",
+    "regex": "(?i)\\bce n'est (?:pas|plus) (?:juste |seulement |qu')?[^.!?\\n]{2,60}[,.;:] ?c'est\\b",
+    "weight": 1,
+    "fix": "Dis Y directement."
+   },
+   {
+    "id": "non-seulement",
+    "name": "« Non seulement X mais aussi Y »",
+    "regex": "(?i)\\bnon seulement\\b[^.!?\\n]{2,80}\\bmais (?:aussi|également|encore)\\b",
+    "weight": 1,
+    "fix": "Deux phrases simples, ou seulement la plus forte."
+   },
+   {
+    "id": "pas-de",
+    "name": "« Pas de X. Pas de Y. Juste Z. »",
+    "regex": "(?i)\\bpas de [^.!?\\n]{1,30}[.,] pas de [^.!?\\n]{1,30}[.,] (?:juste|seulement)\\b",
+    "weight": 1,
+    "fix": "Dis ce que c'est."
+   },
+   {
+    "id": "question-scene",
+    "name": "Question d'une ligne mise en scène",
+    "regex": "(?im)^\\s*(?:le (?:résultat|pire|meilleur|problème|secret|bilan)|la (?:suite|raison|leçon|solution)|pourquoi|comment)\\s*\\?\\s*$",
+    "weight": 1,
+    "fix": "Donne la réponse sans poser la question."
+   },
+   {
+    "id": "ce-que-jai-appris",
+    "name": "« Voici ce que j'ai appris »",
+    "regex": "(?i)\\bvoici (?:ce que|comment|pourquoi) (?:j'|je|nous|on)\\b[^.!?\\n]{0,30}[:.]",
+    "weight": 1,
+    "fix": "Pas besoin d'annoncer. Dis-le."
+   },
+   {
+    "id": "appat",
+    "name": "Appât à commentaires",
+    "regex": "(?im)(?:\\bet (?:vous|toi)|\\bqu'en pensez-vous|\\bqu'en penses-tu|\\bvous en pensez quoi|\\bt'en penses quoi|\\bd'accord ou pas)\\s*\\?\\s*$",
+    "weight": 1,
+    "fix": "Pose une question que seul ce post peut poser."
+   },
+   {
+    "id": "triade",
+    "name": "Rythme ternaire",
+    "regex": "(?i)\\b[\\w-]+, [\\w-]+ et [\\w-]+[.!]",
+    "weight": 0.5,
+    "fix": "OK si c'est une vraie liste. Sinon garde le meilleur mot."
+   }
+  ]
+ }
+}
